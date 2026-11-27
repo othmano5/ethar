@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171716">
+  <meta name="description" content="شِفرة، فريق برمجي طلابي يجمع ايثار قدحنون وكولتان بوشي وسوزان فلاحة. تصميم واجهات وتجربة مستخدم وتطوير حلول ويب متكاملة.">
+  <title>شِفرة — ثلاثة عقول، فكرة تصنع فرقًا</title>
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-shifra.png">
+  <link rel="preload" href="assets/fonts/plex-arabic-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/plex-arabic-semibold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-design" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16M10 10v10m5-15v4"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M12 6.5h5M12 17.5h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="شِفرة، الصفحة الرئيسية">
+        <img class="brand-mark" src="assets/images/shifra-mark.webp" alt="" width="58" height="58" aria-hidden="true">
+        <span class="brand-name">شِفرة<span lang="en">SHIFRA</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="القائمة الرئيسية">
+        <a class="is-active" href="#home">الرئيسية</a>
+        <a href="#about">عن شِفرة</a>
+        <a href="#work">أعمالنا</a>
+        <a href="#team">الفريق</a>
+      </nav>
+      <a class="button button-small button-outline header-contact" href="#contact">لنبنِ شيئًا معًا<svg class="icon"><use href="#i-plus"/></svg></a>
+      <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="قائمة الهاتف" hidden>
+      <a href="#home">الرئيسية</a><a href="#about">عن شِفرة</a><a href="#work">أعمالنا</a><a href="#team">الفريق</a><a href="#contact">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">ثلاثة عقول.<br><span>فكرة تصنع فرقًا.</span></h1>
+        <p>نحن شِفرة، فريق طلابي يجمع شغف البرمجة وحسّ التصميم. نحوّل الأفكار إلى تجارب رقمية بسيطة، ذكية، وقريبة من الناس.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">اكتشف أعمالنا<svg class="icon"><use href="#i-plus"/></svg></a>
+          <a class="text-link" href="#team">تعرّف على الفريق<span class="link-line" aria-hidden="true"></span></a>
+        </div>
+        <div class="hero-team-note">
+          <div class="mini-avatars" aria-hidden="true"><span>ا</span><span>ك</span><span>س</span></div>
+          <span>تخصصات مختلفة.<br><strong>شغف واحد بالبناء.</strong></span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/images/hero-sculpture.webp" alt="منحوتة برتقالية من ثلاث حلقات متشابكة ترمز إلى تكامل أعضاء الفريق" width="1536" height="1024" fetchpriority="high">
+        <div class="art-caption"><span lang="en">THINK. BUILD. CONNECT.</span><img class="icon brand-glyph" src="assets/images/shifra-mark.webp" alt="" width="24" height="24" aria-hidden="true"><span>ثلاثة. معًا.</span></div>
+      </div>
+      <div class="hero-bottom"><span>من أول فكرة، إلى آخر سطر.</span><div class="technology-list" lang="en" dir="ltr"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Figma</span></div></div>
+    </section>
+
+    <div class="statement-band" aria-hidden="true"><div class="container"><span>نصمّم بعناية</span><img class="icon brand-glyph" src="assets/images/shifra-mark.webp" alt="" width="24" height="24" aria-hidden="true"><span>نبرمج بشغف</span><img class="icon brand-glyph" src="assets/images/shifra-mark.webp" alt="" width="24" height="24" aria-hidden="true"><span>نكبر مع كل فكرة</span></div></div>
+
+    <section class="about-section section-space container" id="about" aria-labelledby="about-title">
+      <div class="about-heading"><h2 id="about-title">فريق صغير،<br>بإمكانات <em>تتكامل.</em></h2><div class="about-signature" lang="en" dir="ltr">Good things start<br>with a great team.</div></div>
+      <div class="about-content"><p class="large-copy">نؤمن أن الفكرة الجميلة تستحق تنفيذًا يليق بها. لذلك نجمع التصميم والتطوير في فريق واحد، ونتعلّم مع كل تحدٍّ جديد.</p><p>بين واجهة واضحة، وتجربة استخدام مدروسة، وكود منظّم؛ لكل واحد منّا زاويته الخاصة، ولنا جميعًا هدف واحد: أن نبني شيئًا مفيدًا نفخر به.</p><div class="about-values"><span><svg class="icon"><use href="#i-check"/></svg>تعلّم مستمر</span><span><svg class="icon"><use href="#i-check"/></svg>اهتمام بالتفاصيل</span><span><svg class="icon"><use href="#i-check"/></svg>عمل بروح الفريق</span></div></div>
+    </section>
+
+    <section class="services-section container" id="services" aria-labelledby="services-title">
+      <div class="section-heading"><h2 id="services-title">من الفكرة إلى التجربة.</h2><p>كل تخصص يضيف قطعة إلى الصورة.</p></div>
+      <div class="service-list">
+        <article class="service-row"><div class="service-name"><svg class="icon service-icon"><use href="#i-design"/></svg><h3>تصميم تجربة المستخدم</h3></div><p>نفهم الفكرة، نرسم رحلة المستخدم، ونصمّم واجهات تجعل كل خطوة واضحة.</p><button class="service-button" type="button" data-service="design" aria-label="ابدأ مشروع تصميم تجربة المستخدم"><svg class="icon"><use href="#i-plus"/></svg></button></article>
+        <article class="service-row"><div class="service-name"><svg class="icon service-icon"><use href="#i-code"/></svg><h3>تطوير الواجهات الأمامية</h3></div><p>نحوّل التصاميم إلى صفحات سريعة ومتجاوبة، تعمل بسلاسة على كل شاشة.</p><button class="service-button" type="button" data-service="frontend" aria-label="ابدأ مشروع تطوير واجهات أمامية"><svg class="icon"><use href="#i-plus"/></svg></button></article>
+        <article class="service-row"><div class="service-name"><svg class="icon service-icon"><use href="#i-server"/></svg><h3>الخلفيات وقواعد البيانات</h3></div><p>نبني المنطق خلف الواجهة، وننظّم البيانات ونربط أجزاء المشروع ببعضها.</p><button class="service-button" type="button" data-service="backend" aria-label="ابدأ مشروع خلفيات وقواعد بيانات"><svg class="icon"><use href="#i-plus"/></svg></button></article>
+      </div>
+    </section>
+
+    <section class="work-section section-space container" id="work" aria-labelledby="work-title">
+      <div class="section-heading work-heading"><h2 id="work-title">مساحة للأفكار.<br><em>وهذه بعض ملامحها.</em></h2><p>مشاريع تصوّرية نستعرض بها طريقة تفكيرنا.<br>من أول رسم، إلى تجربة متكاملة.</p></div>
+      <div class="filter-bar" role="group" aria-label="تصفية المشاريع حسب المجال"><button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">كل الأعمال<span>3</span></button><button class="filter-button" type="button" data-filter="web" aria-pressed="false">مواقع الويب</button><button class="filter-button" type="button" data-filter="app" aria-pressed="false">تطبيقات الويب</button><button class="filter-button" type="button" data-filter="design" aria-pressed="false">تصميم الواجهات</button></div>
+      <p class="sr-only" id="filter-status" role="status" aria-live="polite">تظهر 3 مشاريع</p>
+      <div class="projects-grid">
+        <article class="project-card project-featured" data-category="web" data-project-card="nabt">
+          <button class="project-image-button" type="button" data-project="nabt" aria-label="عرض تفاصيل نبت، متجر يجعل الحياة أكثر خضرة"><img src="assets/images/nabt.webp" alt="نموذج حاسوب محمول يعرض متجر نبت للنباتات على خلفية خضراء" width="1536" height="1024" loading="lazy"><span class="project-open"><svg class="icon"><use href="#i-plus"/></svg><span>اكتشف المشروع</span></span></button>
+          <div class="project-info"><div><span class="project-category">متجر إلكتروني · تطوير الويب</span><h3><button type="button" data-project="nabt">نبت <span>حياة أكثر خضرة.</span></button></h3></div><span class="project-tech" lang="en" dir="ltr">HTML / CSS / JavaScript</span></div>
+        </article>
+        <article class="project-card" data-category="app" data-project-card="madar">
+          <button class="project-image-button" type="button" data-project="madar" aria-label="عرض تفاصيل مدار، مساحة لتنظيم يومك"><img src="assets/images/madar.webp" alt="نموذج لوحة مدار لتنظيم المهام والتقويم بواجهة بنفسجية هادئة" width="1536" height="1024" loading="lazy"><span class="project-open"><svg class="icon"><use href="#i-plus"/></svg><span>اكتشف المشروع</span></span></button>
+          <div class="project-info"><div><span class="project-category">إدارة المهام · تطبيق ويب</span><h3><button type="button" data-project="madar">مدار <span>ليوم أكثر وضوحًا.</span></button></h3></div><span class="project-tech" lang="en" dir="ltr">Node.js / SQL</span></div>
+        </article>
+        <article class="project-card" data-category="design" data-project-card="wijha">
+          <button class="project-image-button" type="button" data-project="wijha" aria-label="عرض تفاصيل وجهة، رحلتك تبدأ بفكرة"><img src="assets/images/wijha.webp" alt="شاشتان لتطبيق وجهة لاكتشاف أماكن السفر على خلفية برتقالية رملية" width="1536" height="1024" loading="lazy"><span class="project-open"><svg class="icon"><use href="#i-plus"/></svg><span>اكتشف المشروع</span></span></button>
+          <div class="project-info"><div><span class="project-category">السفر والاكتشاف · تصميم واجهات</span><h3><button type="button" data-project="wijha">وجهة <span>رحلتك تبدأ بفكرة.</span></button></h3></div><span class="project-tech" lang="en" dir="ltr">Figma / UI / UX</span></div>
+        </article>
+      </div>
+      <p class="work-note"><img class="icon brand-glyph" src="assets/images/shifra-mark.webp" alt="" width="24" height="24" aria-hidden="true">مشاريع تجريبية بصور مولّدة بالذكاء الاصطناعي، تعبّر عن أفكار مقترحة للفريق.</p>
+    </section>
+
+    <section class="team-section section-space" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-heading"><h2 id="team-title">وراء كل سطر، <em>شخص.</em></h2><p>تعرّف على الفريق الذي يجمع التفاصيل.</p></div>
+        <div class="team-grid">
+          <article class="member-card"><div class="member-visual member-visual-peach" aria-hidden="true"><span class="member-monogram">ا</span><span class="member-symbol">&lt;/&gt;</span><span class="member-visual-label" lang="en">FRONTEND DEVELOPER</span></div><div class="member-details"><span class="member-role">تطوير الواجهات الأمامية</span><h3>ايثار قدحنون</h3><p>أحوّل الأفكار والتصاميم إلى صفحات حيّة. أهتم بتفاصيل الواجهة، وسهولة التفاعل، وأن تبدو التجربة جميلة على كل جهاز.</p><div class="skill-tags" lang="en" dir="ltr"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><button class="member-work-link" type="button" data-member-work="web">استكشف مجال ايثار<svg class="icon"><use href="#i-plus"/></svg></button></div></article>
+          <article class="member-card"><div class="member-visual member-visual-lilac" aria-hidden="true"><span class="member-monogram">ك</span><span class="member-symbol">{ }</span><span class="member-visual-label" lang="en">BACKEND DEVELOPER</span></div><div class="member-details"><span class="member-role">الخلفيات وقواعد البيانات</span><h3>كولتان بوشي</h3><p>أرتّب ما يحدث خلف الشاشة. أستمتع بحل المشكلات، وتصميم قواعد البيانات، وبناء منطق يجعل أجزاء المشروع تعمل معًا بانسجام.</p><div class="skill-tags" lang="en" dir="ltr"><span>Node.js</span><span>SQL</span><span>REST APIs</span></div><button class="member-work-link" type="button" data-member-work="app">استكشف مجال كولتان<svg class="icon"><use href="#i-plus"/></svg></button></div></article>
+          <article class="member-card"><div class="member-visual member-visual-green" aria-hidden="true"><span class="member-monogram">س</span><svg class="icon member-symbol"><use href="#i-design"/></svg><span class="member-visual-label" lang="en">UI / UX DESIGNER</span></div><div class="member-details"><span class="member-role">تصميم تجربة المستخدم والواجهات</span><h3>سوزان فلاحة</h3><p>أبدأ بالسؤال: كيف سيشعر المستخدم؟ أرسم رحلات استخدام واضحة، وأختار الألوان والتفاصيل التي تمنح كل فكرة شخصيتها.</p><div class="skill-tags" lang="en" dir="ltr"><span>Figma</span><span>UI Design</span><span>Prototyping</span></div><button class="member-work-link" type="button" data-member-work="design">استكشف مجال سوزان<svg class="icon"><use href="#i-plus"/></svg></button></div></article>
+        </div>
+        <p class="team-note">التخصصات والنبذات توزيع مقترح لتعريف الفريق، ويمكن تخصيصها حسب خبرة كل عضو.</p>
+      </div>
+    </section>
+
+    <section class="process-section section-space container" aria-labelledby="process-title"><div class="section-heading"><h2 id="process-title">خطوات واضحة.<br><em>من البداية.</em></h2><p>نحبّ أن تكون رحلة بناء المشروع<br>ببساطة التجربة نفسها.</p></div><ol class="process-list"><li><span class="process-step">1</span><h3>نسمع الفكرة</h3><p>نفهم الهدف، ونسأل عن التفاصيل، ونحدد ما تحتاجه التجربة فعلًا.</p></li><li><span class="process-step">2</span><h3>نرسم الطريق</h3><p>ننظم المحتوى ونصمّم تصورًا واضحًا قبل أن نبدأ بالبرمجة.</p></li><li><span class="process-step">3</span><h3>نبني ونجرب</h3><p>نطوّر خطوة بخطوة، ونراجع الاستخدام على الهاتف والحاسوب.</p></li><li><span class="process-step">4</span><h3>نضيف اللمسة الأخيرة</h3><p>نراجع التفاصيل ونجهّز الملفات لتكون بداية سهلة لما يأتي بعدها.</p></li></ol></section>
+
+    <section class="contact-section section-space" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div class="contact-copy"><div class="contact-spark" aria-hidden="true"><img class="icon brand-glyph" src="assets/images/shifra-mark.webp" alt="" width="24" height="24" aria-hidden="true"></div><h2 id="contact-title">عندك فكرة؟<br>خلّينا <span>نعطيها شِفرة.</span></h2><p>موقع، تجربة جديدة، أو مشروع طلابي مختلف.<br>كل بداية جميلة تستحق حديثًا.</p><div class="contact-caption"><span>تصميم + برمجة + شغف</span><span lang="en">LET’S MAKE IT HAPPEN.</span></div></div><form id="contact-form" class="contact-form"><div class="form-pair"><div class="form-field"><label for="full-name">الاسم <span aria-hidden="true">*</span></label><input id="full-name" name="name" type="text" placeholder="كيف نناديك؟" autocomplete="name" maxlength="100" required></div><div class="form-field"><label for="email">البريد الإلكتروني <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" dir="ltr" maxlength="254" required></div></div><div class="form-field"><label for="service">بماذا نقدر أن نساعدك؟</label><div class="select-wrap"><select id="service" name="service"><option value="full">مشروع متكامل</option><option value="design">تصميم تجربة المستخدم والواجهات</option><option value="frontend">تطوير الواجهات الأمامية</option><option value="backend">الخلفيات وقواعد البيانات</option><option value="other">فكرة أخرى</option></select><svg class="icon"><use href="#i-chevron"/></svg></div></div><div class="form-field"><label for="message">احكِ لنا عن فكرتك <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="4" placeholder="ما الذي تحب أن نبنيه معًا؟" minlength="10" maxlength="3000" required></textarea><span class="field-hint">10 أحرف على الأقل</span></div><button class="button button-primary submit-button" type="submit">جهّز رسالة المشروع<svg class="icon"><use href="#i-mail"/></svg></button><p class="form-notice">هذا النموذج يجهّز رسالة للنسخ أو التنزيل. لا يرسلها تلقائيًا؛ أضف وسيلة تواصل الفريق عند تخصيص الموقع.</p></form></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a href="#home" class="brand" aria-label="شِفرة، العودة إلى بداية الصفحة"><img class="brand-mark" src="assets/images/shifra-mark.webp" alt="" width="58" height="58" aria-hidden="true"><span class="brand-name">شِفرة<span lang="en">SHIFRA</span></span></a><p>أفكارنا تبدأ هنا. وأثرها يمتد أبعد.</p><a class="footer-back" href="#home">العودة إلى البداية<svg class="icon"><use href="#i-plus"/></svg></a></div><div class="container footer-bottom"><span>© <span id="current-year">2026</span> شِفرة. صُنع بروح الفريق.</span><span>ايثار قدحنون · كولتان بوشي · سوزان فلاحة</span><span lang="en" dir="ltr">DESIGNED &amp; CODED WITH CARE.</span></div></footer>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" data-close-dialog="project-dialog" aria-label="إغلاق تفاصيل المشروع"><svg class="icon"><use href="#i-close"/></svg></button><div class="dialog-scroll"><img id="dialog-image" class="dialog-project-image" src="assets/images/nabt.webp" alt="" width="1536" height="1024"><div class="dialog-project-body"><p class="project-category" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-columns"><div><h3>فكرة المشروع</h3><p id="dialog-challenge"></p></div><div><h3>ما الذي يتضمنه التصوّر؟</h3><ul id="dialog-features"></ul></div></div><div class="dialog-credit"><span id="dialog-member"></span><span id="dialog-tech" lang="en" dir="ltr"></span></div><p class="dialog-note">تصوّر تعليمي بصورة مولّدة بالذكاء الاصطناعي؛ هذا العرض يشرح الفكرة ولا يمثل تطبيقًا منشورًا.</p><button class="button button-primary" type="button" id="similar-project">أريد مناقشة فكرة مشابهة<svg class="icon"><use href="#i-plus"/></svg></button></div></div></dialog>
+
+  <dialog id="message-dialog" class="message-dialog" aria-labelledby="message-dialog-title"><button class="dialog-close" type="button" data-close-dialog="message-dialog" aria-label="إغلاق الرسالة"><svg class="icon"><use href="#i-close"/></svg></button><div class="message-dialog-body"><svg class="icon message-ready-icon"><use href="#i-check"/></svg><h2 id="message-dialog-title">فكرتك صارت رسالة.</h2><p>انسخها أو نزّلها، ثم شاركها عبر وسيلة التواصل التي تختارها.</p><label class="sr-only" for="message-preview">رسالة المشروع الجاهزة للنسخ</label><textarea id="message-preview" rows="11" readonly></textarea><div class="message-actions"><button class="button button-primary" id="copy-message" type="button">نسخ الرسالة<svg class="icon"><use href="#i-copy"/></svg></button><button class="button button-outline" id="download-message" type="button">تنزيل ملف نصي<svg class="icon"><use href="#i-download"/></svg></button></div><p id="copy-status" role="status" aria-live="polite"></p></div></dialog>
+</body>
+</html>
